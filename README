@@ -1,0 +1,46 @@
+# Word Combination Generator
+
+This project generates all possible combinations of your input words and numbers, including every capitalization and separator variation.
+
+## Features
+
+- Generates all permutations of the input words/numbers
+- Applies all possible capitalization combinations (e.g., `word`, `Word`, `WORD`, etc.)
+- Supports different separators: no separator, underscore `_`, hyphen `-`, and space
+- Saves all generated combinations to a timestamped text file
+
+## Usage
+
+1. Run the script:
+
+    ```sh
+    python Generate.py
+    ```
+
+2. Enter your words and/or numbers separated by spaces when prompted.
+
+3. The script will generate all possible combinations and save them to a file named like `combinations_YYYYMMDD-HHMMSS.txt`.
+
+## Example
+
+```
+Enter words/numbers separated by space: apple 123 banana
+```
+
+This will generate combinations such as:
+
+- apple123banana
+- Apple_123_Banana
+- BANANA-APPLE-123
+- 123 banana apple
+- ...and many more
+
+## Requirements
+
+- Python 3.x
+
+No external dependencies are required.
+
+## License
+
+MIT License
